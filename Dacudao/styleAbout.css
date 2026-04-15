@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home_navbar{
+   font-family: 'Dancing Script', cursive;
+  background-color: #fff8f0;
+}
+
+.logo {
+   font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 2px;
+    
+}
+
+.navbar{
+    background-color: #8B0000; ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+  color: white;
+
+}
+
+.nav_links {
+    list-style: none;
+    display: flex;
+    font-size: 20px;
+    gap: 30px;
+}
+
+li {
+    margin: 0 10px;
+
+}
+
+a {
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    background-color: #332603;
+    text-decoration: underline;
+}
+.navbar_links a:active {
+    color: #332603;
+    text-decoration: underline;
+}
+.sisig {
+    height: 120px;
+    width: 170px;
+}
+
+/* ABOUT PAGE STYLES */
+.about-header {
+  text-align: center;
+  background-color: #8B0000;
+  color: white;
+  padding: 80px 20px;
+}
+
+.about-header h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 64px;
+  margin-bottom: 10px;
+}
+
+.about-header p {
+  font-size: 18px;
+  font-weight: 300;
+}
+
+/* ABOUT CONTENT */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 50px;
+  gap: 50px;
+}
+
+.about-image img {
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.about-text h2 {
+  font-family: 'Dancing Script', cursive;
+  color: #8B0000;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
